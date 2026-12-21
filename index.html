@@ -169,4 +169,90 @@ footer .mark{font-size:20px}
  .av{width:36px;height:36px;margin-right:9px}
  .lead .av{width:44px;height:44px}
 }
-</style></head><body><div class="topbar"><div class="wrap"><a class="mark" href="index.html">Kosecki&#x27;s Power Rankings</a></div></div><header class="hero"><div class="wrap"><h1>Power</h1><div class="sub">Rankings, every league</div></div></header><section class="sec"><div class="wrap"><div class="leagues"><a href="hoop-society/index.html"><i style="background:#f5c842"></i><div><div class="wk">Hoop Society</div><small>9 editions posted</small></div></a><a href="hoop-society-2/index.html"><i style="background:#9b72ff"></i><div><div class="wk">Hoop Society 2.0</div><small>9 editions posted</small></div></a><a href="nba2/index.html"><i style="background:#4a9eff"></i><div><div class="wk">NBA 2.0</div><small>9 editions posted</small></div></a><a href="ucl/index.html"><i style="background:#1e90ff"></i><div><div class="wk">UEFA Champions League</div><small>9 editions posted</small></div></a><a href="mannnn/index.html"><i style="background:#e84393"></i><div><div class="wk">Mannnn</div><small>9 editions posted</small></div></a></div></div></section><div class="foot"><footer><div class="wrap"><span class="mark">Kosecki&#x27;s Power Rankings</span></div></footer></div></body></html>
+
+:root{--pine:#0d3b2c;--berry:#b8142a;--gold:#f2b632;--snow:#f5f9fc}
+body{background:var(--snow)}
+.jump{background:var(--snow)}
+.hero{background:var(--pine);color:#fff;position:relative;overflow:hidden;padding:78px 0 66px}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{text-shadow:0 5px 0 rgba(0,0,0,.28)}
+.hero .sub{color:var(--gold);font-size:clamp(27px,7.4vw,54px)}
+.xhat{position:relative;display:inline-block}
+.xhat svg{position:absolute;left:-.06em;top:-.36em;width:.6em;height:.5em;overflow:visible;transform:rotate(-9deg)}
+.xtree{position:absolute;right:max(14px,calc(50% - 470px));bottom:26px;height:min(80%,270px);width:auto;z-index:1}
+.xdrift{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:44px;z-index:2;display:block}
+.xsleigh{position:absolute;top:10px;left:0;width:210px;height:56px;z-index:1;opacity:.95;animation:xfly 30s linear infinite}
+@keyframes xfly{0%{transform:translate(-240px,34px) rotate(-3deg)}22%{transform:translate(42vw,4px) rotate(-1deg)}45%,100%{transform:translate(calc(100vw + 60px),20px) rotate(3deg)}}
+.xbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+.xcount{background:var(--berry);color:#fff;font-weight:800;font-size:15px;padding:7px 12px}
+.xbtn{font:inherit;font-weight:700;font-size:14px;color:#fff;background:transparent;border:2px solid #fff;padding:5px 12px;cursor:pointer}
+.xbtn:hover,.xbtn[aria-pressed=true]{background:#fff;color:var(--pine)}
+.xbtn:focus-visible,.xgift summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.xlights{display:block;width:100%;height:34px;background:var(--pine)}
+.xlights .b{animation:xglow 2.4s ease-in-out infinite}
+.xlights .b2{animation-delay:.6s}.xlights .b3{animation-delay:1.2s}.xlights .b4{animation-delay:1.8s}
+@keyframes xglow{0%,100%{opacity:1}50%{opacity:.35}}
+.team{border-top:0;background:repeating-linear-gradient(115deg,var(--berry) 0 14px,#fff 14px 28px) top/100% 8px no-repeat;padding-top:28px}
+.tierband{display:flex;justify-content:space-between;align-items:baseline;gap:14px;background:var(--pine);border-left:12px solid var(--berry)}
+.tierband small{font-stretch:100%;font-style:normal;font-weight:600;font-size:13px;text-transform:none;word-spacing:0;opacity:.85;white-space:nowrap}
+.team:not(.lead) .num{position:relative;display:grid;place-items:center;width:92px;height:92px;min-width:0;margin-top:6px;border-radius:50%;font-size:58px;line-height:1;padding:0 4px 0 0;color:#fff;background:radial-gradient(circle at 32% 26%,#f0707f 0,var(--berry) 46%,#7d0a19 100%)}
+.team:not(.lead) .num::before{content:"";position:absolute;top:-10px;left:50%;width:20px;height:13px;margin-left:-10px;background:var(--gold);border-radius:3px 3px 0 0}
+.team:not(.lead) .num::after{content:"";position:absolute;top:-19px;left:50%;width:10px;height:10px;margin-left:-7px;border:2px solid #a97a12;border-radius:50%}
+.team.x1:not(.lead) .num{background:radial-gradient(circle at 32% 26%,#58a985 0,#14603f 46%,#072b1d 100%)}
+.team.x2:not(.lead) .num{color:#241a00;background:radial-gradient(circle at 32% 26%,#ffe9a8 0,var(--gold) 50%,#b67c0a 100%)}
+.lead .num{color:#fff;background:linear-gradient(90deg,transparent 44%,var(--gold) 44% 56%,transparent 56%),var(--berry);position:relative;padding:18px 20px 8px 14px;text-shadow:0 3px 0 rgba(0,0,0,.35)}
+.xbow{position:absolute;left:50%;top:-30px;width:72px;height:36px;margin-left:-36px}
+.kicker span{background:linear-gradient(transparent 50%,#ffd9a0 50%,#ffd9a0 93%,transparent 93%)}
+.xgift{margin-top:22px;max-width:66ch}
+.xgift summary{display:flex;align-items:center;gap:14px;text-decoration:none;font-size:16px;font-weight:800;color:#fff;padding:12px 16px;background:linear-gradient(90deg,transparent 30px,var(--gold) 30px 42px,transparent 42px),repeating-linear-gradient(135deg,#a51225 0 16px,var(--berry) 16px 32px);padding-left:60px}
+.xgift summary::after,.xgift[open] summary::after{content:""}
+.xgift summary svg{margin-left:auto;flex:none}
+.xgift summary .o{display:none}
+.xgift[open] summary .o{display:inline}.xgift[open] summary .c{display:none}
+.xgift p{background:#fff;border:2px dashed var(--berry);border-top:0;padding:14px 16px 15px;font-size:17px;font-weight:600}
+.xgift[open] p{animation:xpop .35s ease-out}
+@keyframes xpop{from{transform:translateY(-10px);opacity:0}to{transform:none;opacity:1}}
+.slipband{background:#dfeae5}
+.xsnow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.xsnow.in{position:absolute;z-index:1}
+.leagues .xlive{display:inline-block;color:var(--berry);font-weight:800}
+footer{background:var(--pine)}
+@media(max-width:560px){
+ .hero{padding-top:58px}
+ .xtree{height:104px;bottom:auto;top:28px;right:14px}
+ .team:not(.lead) .num{width:66px;height:66px;font-size:41px}
+ .xgift summary{font-size:15px}
+ .xsleigh{width:140px;height:38px}
+}
+@media(prefers-reduced-motion:reduce){.xsleigh{display:none}.xlights .b,.xgift[open] p{animation:none}}
+@media print{.xsnow,.xsleigh,.xbar{display:none}}
+</style></head><body><div class="topbar"><div class="wrap"><a class="mark" href="index.html">Kosecki&#x27;s Power Rankings</a></div></div><svg class="xlights" aria-hidden="true"><defs><pattern id="xl" width="160" height="34" patternUnits="userSpaceOnUse"><path d="M0 5Q40 22 80 5T160 5" fill="none" stroke="#04150f" stroke-width="2.5"/><g class="b b1"><rect x="17" y="12" width="6" height="5" fill="#04150f"/><ellipse cx="20" cy="23" rx="5.5" ry="8" fill="#ff4b5c"/></g><g class="b b2"><rect x="57" y="12" width="6" height="5" fill="#04150f"/><ellipse cx="60" cy="23" rx="5.5" ry="8" fill="#ffd34d"/></g><g class="b b3"><rect x="97" y="3" width="6" height="5" fill="#04150f"/><ellipse cx="100" cy="14" rx="5.5" ry="8" fill="#4fd08a"/></g><g class="b b4"><rect x="137" y="3" width="6" height="5" fill="#04150f"/><ellipse cx="140" cy="14" rx="5.5" ry="8" fill="#5db7ff"/></g></pattern></defs><rect width="100%" height="34" fill="url(#xl)"/></svg><header class="hero"><svg class="xsleigh" viewBox="0 0 210 56" aria-hidden="true"><g fill="#fff"><path d="M8 20c0 16 6 20 18 20h34c8 0 12-6 14-16l-10-2c-2 6-4 8-10 8H34c-6 0-8-4-10-12z"/><path d="M10 46h60c8 0 10-4 10-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M20 40v6M54 40v6" stroke="#fff" stroke-width="3"/><circle cx="52" cy="12" r="6"/><path d="M44 18h16l3 13H42z"/></g><g transform="translate(30 20) scale(1.05)"><circle r="10" fill="#e8772e"/><path d="M-10 0H10M0-10V10M-7-7Q0 0-7 7M7-7Q0 0 7 7" fill="none" stroke="#4a1d05" stroke-width="1.5"/></g><path d="M74 26Q100 34 120 26T164 24" fill="none" stroke="#f2b632" stroke-width="1.6"/><g id="xr" fill="#fff"><path d="M112 22h22c4 0 6-3 8-8l6-1 6 4-1 3-7 1c-1 6-3 9-7 10l5 11-3 1-8-11h-12l-8 11-3-2 5-12c-3-2-4-4-3-7z"/><path d="M146 13l-1-9M146 9l-5-4M149 13l4-8M151 9l5-2" stroke="#fff" stroke-width="1.600" fill="none"/></g><use href="#xr" x="48" y="-3"/><circle cx="202" cy="14" r="2.600" fill="#ff3b4e"/></svg><div class="wrap"><h1>Power</h1><div class="sub">Rankings, every league</div><div class="xbar"><button class="xbtn" id="xsnowbtn" type="button" aria-pressed="true">Snow: on</button><button class="xbtn" id="xjingle" type="button" aria-pressed="false">Play Jingle Bells</button></div></div><svg class="xtree" viewBox="0 0 170 240" aria-hidden="true"><rect x="74" y="200" width="22" height="34" fill="#6b4226"/><path d="M85 22 128 88H108L146 142H122L164 206H6L48 142H24L62 88H42z" fill="#1f7a4f"/><path d="M85 22 128 88H108L146 142H122L164 206H85z" fill="#17613e"/><path d="M52 92Q86 112 118 84M36 146Q86 172 136 136M22 202Q90 214 152 188" fill="none" stroke="#f2b632" stroke-width="3" stroke-linecap="round"/><g transform="translate(70 78) scale(0.75)"><circle r="10" fill="#e8772e"/><path d="M-10 0H10M0-10V10M-7-7Q0 0-7 7M7-7Q0 0 7 7" fill="none" stroke="#4a1d05" stroke-width="1.5"/></g><g transform="translate(100 116) scale(0.9)"><circle r="10" fill="#e8772e"/><path d="M-10 0H10M0-10V10M-7-7Q0 0-7 7M7-7Q0 0 7 7" fill="none" stroke="#4a1d05" stroke-width="1.5"/></g><g transform="translate(58 132) scale(0.9)"><circle r="10" fill="#e8772e"/><path d="M-10 0H10M0-10V10M-7-7Q0 0-7 7M7-7Q0 0 7 7" fill="none" stroke="#4a1d05" stroke-width="1.5"/></g><g transform="translate(88 182) scale(1)"><circle r="10" fill="#e8772e"/><path d="M-10 0H10M0-10V10M-7-7Q0 0-7 7M7-7Q0 0 7 7" fill="none" stroke="#4a1d05" stroke-width="1.5"/></g><g transform="translate(128 178) scale(0.9)"><circle r="10" fill="#e8772e"/><path d="M-10 0H10M0-10V10M-7-7Q0 0-7 7M7-7Q0 0 7 7" fill="none" stroke="#4a1d05" stroke-width="1.5"/></g><g transform="translate(42 184) scale(0.9)"><circle r="10" fill="#e8772e"/><path d="M-10 0H10M0-10V10M-7-7Q0 0-7 7M7-7Q0 0 7 7" fill="none" stroke="#4a1d05" stroke-width="1.5"/></g><path d="M85 2l6.500 13.500 14.800 2-10.800 10.300 2.700 14.700L85 35.500 71.800 42.500l2.700-14.700L63.700 17.500l14.800-2z" fill="#ffd34d"/><path d="M6 206q14-10 26 0t28 0 26 0 28 0 26 0 24 0v6H6z" fill="#fff"/></svg><svg class="xdrift" viewBox="0 0 1200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26C120 2 220 6 340 22S560 40 700 20 940 4 1040 18s120 14 160 4V44H0z" fill="#fff"/></svg></header><section class="sec"><div class="wrap"><div class="leagues"><a href="hoop-society/index.html"><i style="background:#f5c842"></i><div><div class="wk">Hoop Society</div><small>10 editions posted</small></div></a><a href="hoop-society-2/index.html"><i style="background:#9b72ff"></i><div><div class="wk">Hoop Society 2.0</div><small>10 editions posted</small></div></a><a href="nba2/index.html"><i style="background:#4a9eff"></i><div><div class="wk">NBA 2.0</div><small>10 editions posted</small></div></a><a href="ucl/index.html"><i style="background:#1e90ff"></i><div><div class="wk">UEFA Champions League</div><small>10 editions posted</small></div></a><a href="mannnn/index.html"><i style="background:#e84393"></i><div><div class="wk">Mannnn</div><small>10 editions posted</small></div></a></div></div></section><div class="foot"><footer><div class="wrap"><span class="mark">Kosecki&#x27;s Power Rankings</span></div><div class="wrap">Merry Christmas from the whole operation.</div></footer></div><!-- christmas edition --><script>(function(){
+var still=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+var count=document.getElementById('xcount');
+if(count){var n=new Date(),d=Math.round((new Date(2026,11,25)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+if(d>0){count.textContent=d+(d===1?' sleep':' sleeps')+' till Christmas'}else if(d===0){count.textContent='Merry Christmas. Now go set your lineup.'}}
+var c=document.createElement('canvas');c.className='xsnow';c.setAttribute('aria-hidden','true');document.body.appendChild(c);
+var hero=document.querySelector('.hero'),c2=c.cloneNode();c2.className='xsnow in';if(hero){hero.appendChild(c2)}
+var g=c.getContext('2d'),g2=c2.getContext('2d'),hh=0,f=[],w,h,on=false,raf=0,last=0;
+function size(){var r=Math.min(window.devicePixelRatio||1,2);w=innerWidth;h=innerHeight;c.width=w*r;c.height=h*r;g.setTransform(r,0,0,r,0,0);if(hero){hh=hero.offsetHeight;c2.width=w*r;c2.height=hh*r;g2.setTransform(r,0,0,r,0,0)}}
+function fill(){f=[];var m=Math.min(90,Math.round(w/11));for(var i=0;i<m;i++){f.push({x:Math.random()*w,y:Math.random()*h,r:1.3+Math.random()*2.7,v:22+Math.random()*42,p:Math.random()*6.3})}}
+function step(t){if(!on){return}var dt=Math.min((t-last)/1000,.05);last=t;g.clearRect(0,0,w,h);g.fillStyle='#c3d8e8';
+var top=hero?hero.getBoundingClientRect().top:0,see=hero&&top+hh>0;if(see){g2.clearRect(0,0,w,hh);g2.fillStyle='#fff'}
+f.forEach(function(s){s.y+=s.v*dt;s.p+=dt;s.x+=Math.sin(s.p)*14*dt;if(s.y>h+5){s.y=-5;s.x=Math.random()*w}g.beginPath();g.arc(s.x,s.y,s.r,0,6.3);g.fill();if(see&&s.y>top&&s.y<top+hh){g2.beginPath();g2.arc(s.x,s.y-top,s.r,0,6.3);g2.fill()}});raf=requestAnimationFrame(step)}
+var sb=document.getElementById('xsnowbtn');
+function snow(v){on=v;cancelAnimationFrame(raf);if(v){last=performance.now();raf=requestAnimationFrame(step)}else{g.clearRect(0,0,w,h);g2.clearRect(0,0,w,hh)}if(sb){sb.setAttribute('aria-pressed',v);sb.textContent=v?'Snow: on':'Snow: off'}}
+size();fill();addEventListener('resize',function(){var o=w;size();if(o!==w){fill()}});
+var pref=get('xsnow');snow(pref?pref==='1':!still);
+if(sb){sb.onclick=function(){snow(!on);put('xsnow',on?'1':'0')}}
+/* Jingle Bells (1857), played on plain oscillators. ALEX */
+var jb=document.getElementById('xjingle'),ac=null,end=0;
+if(jb){jb.onclick=function(){
+if(ac){ac.close();ac=null;clearTimeout(end);jb.textContent='Play Jingle Bells';jb.setAttribute('aria-pressed','false');return}
+var A=window.AudioContext||window.webkitAudioContext;if(!A){return}ac=new A();
+var N={C:523.25,D:587.33,E:659.25,F:698.46,G:783.99},s='E1E1E2E1E1E2E1G1C1.5D.5E4F1F1F1.5F.5F1E1E1E.5E.5E1D1D1E1D2G2E1E1E2E1E1E2E1G1C1.5D.5E4F1F1F1.5F.5F1E1E1E.5E.5G1G1F1D1C4',t=ac.currentTime+.08,b=.29;
+s.replace(/([A-G])(\d*\.?\d+?)(?=[A-G]|$)/g,function(_,k,l){var len=parseFloat(l)*b;[1,2.76].forEach(function(m,i){var o=ac.createOscillator(),v=ac.createGain();o.type=i?'sine':'triangle';o.frequency.value=N[k]*m;v.gain.setValueAtTime(i?.05:.16,t);v.gain.exponentialRampToValueAtTime(.0008,t+Math.max(len,.35)*1.25);o.connect(v);v.connect(ac.destination);o.start(t);o.stop(t+Math.max(len,.35)*1.3)});t+=len});
+jb.textContent='Make it stop';jb.setAttribute('aria-pressed','true');
+end=setTimeout(function(){if(ac){jb.onclick()}},(t-ac.currentTime+.6)*1000)}}
+})()</script></body></html>
