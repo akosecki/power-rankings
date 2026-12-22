@@ -246,13 +246,23 @@ function snow(v){on=v;cancelAnimationFrame(raf);if(v){last=performance.now();raf
 size();fill();addEventListener('resize',function(){var o=w;size();if(o!==w){fill()}});
 var pref=get('xsnow');snow(pref?pref==='1':!still);
 if(sb){sb.onclick=function(){snow(!on);put('xsnow',on?'1':'0')}}
-/* Jingle Bells (1857), played on plain oscillators. ALEX */
-var jb=document.getElementById('xjingle'),ac=null,end=0;
+/* Jingle Bells (1857), rendered to a real audio track so phones play it with the ringer off. ALEX */
+var jb=document.getElementById('xjingle'),au=null;
+function tune(){
+var N={C:523.25,D:587.33,E:659.25,F:698.46,G:783.99},s='E1E1E2E1E1E2E1G1C1.5D.5E4F1F1F1.5F.5F1E1E1E.5E.5E1D1D1E1D2G2E1E1E2E1E1E2E1G1C1.5D.5E4F1F1F1.5F.5F1E1E1E.5E.5G1G1F1D1C4';
+var R=22050,b=.29,t=.05,list=[];
+s.replace(/([A-G])(\d*\.?\d+?)(?=[A-G]|$)/g,function(_,k,l){var len=parseFloat(l)*b;list.push([N[k],t,Math.max(len,.35)*1.25]);t+=len});
+var n=Math.ceil((t+.7)*R),mix=new Float32Array(n);
+list.forEach(function(q){var from=Math.floor(q[1]*R),m=Math.min(Math.floor(q[2]*R),n-from),w=6.28318*q[0]/R;
+for(var i=0;i<m;i++){var d=Math.exp(-5*i/m)*Math.min(1,i/90,(m-i)/300);mix[from+i]+=d*(.42*Math.sin(w*i)+.1*Math.sin(3*w*i)+.12*Math.sin(2.76*w*i))}});
+var v=new DataView(new ArrayBuffer(44+n*2));function tx(o,x){for(var i=0;i<x.length;i++){v.setUint8(o+i,x.charCodeAt(i))}}
+tx(0,'RIFF');v.setUint32(4,36+n*2,true);tx(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,R,true);v.setUint32(28,R*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);tx(36,'data');v.setUint32(40,n*2,true);
+for(var i=0;i<n;i++){v.setInt16(44+i*2,Math.max(-1,Math.min(1,mix[i]))*32000,true)}
+return URL.createObjectURL(new Blob([v],{type:'audio/wav'}))}
+function idle(){jb.textContent='Play Jingle Bells';jb.setAttribute('aria-pressed','false')}
 if(jb){jb.onclick=function(){
-if(ac){ac.close();ac=null;clearTimeout(end);jb.textContent='Play Jingle Bells';jb.setAttribute('aria-pressed','false');return}
-var A=window.AudioContext||window.webkitAudioContext;if(!A){return}ac=new A();
-var N={C:523.25,D:587.33,E:659.25,F:698.46,G:783.99},s='E1E1E2E1E1E2E1G1C1.5D.5E4F1F1F1.5F.5F1E1E1E.5E.5E1D1D1E1D2G2E1E1E2E1E1E2E1G1C1.5D.5E4F1F1F1.5F.5F1E1E1E.5E.5G1G1F1D1C4',t=ac.currentTime+.08,b=.29;
-s.replace(/([A-G])(\d*\.?\d+?)(?=[A-G]|$)/g,function(_,k,l){var len=parseFloat(l)*b;[1,2.76].forEach(function(m,i){var o=ac.createOscillator(),v=ac.createGain();o.type=i?'sine':'triangle';o.frequency.value=N[k]*m;v.gain.setValueAtTime(i?.05:.16,t);v.gain.exponentialRampToValueAtTime(.0008,t+Math.max(len,.35)*1.25);o.connect(v);v.connect(ac.destination);o.start(t);o.stop(t+Math.max(len,.35)*1.3)});t+=len});
+if(au&&!au.paused){au.pause();au.currentTime=0;idle();return}
+if(!au){au=new Audio(tune());au.onended=idle}
 jb.textContent='Make it stop';jb.setAttribute('aria-pressed','true');
-end=setTimeout(function(){if(ac){jb.onclick()}},(t-ac.currentTime+.6)*1000)}}
+var go=au.play();if(go&&go.catch){go.catch(function(e){if(e.name!=='AbortError'){idle();jb.textContent='Sound blocked, tap again'}})}}}
 })()</script></body></html>
